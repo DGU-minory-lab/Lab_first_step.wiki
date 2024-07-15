@@ -16,7 +16,7 @@
 
 ## 서버 관련 지침서
   - [서버 지침서](https://github.com/DGU-minory-lab/Lab_first_step/wiki/%EC%84%9C%EB%B2%84-%EC%86%8C%EA%B0%9C)
-  - [slurm 사용법]
+  - [slurm 사용법](https://github.com/DGU-minory-lab/Lab_first_step/wiki/SLURM-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ## 인터넷 관련
   - [2024 랩 인터넷 구조]
