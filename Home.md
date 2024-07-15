@@ -15,7 +15,7 @@
   - [공부할 것](https://github.com/DGU-minory-lab/Lab_first_step/wiki/%EA%B3%B5%EB%B6%80%ED%95%A0%EB%A7%8C%ED%95%9C-%EA%B2%83%EB%93%A4)
 
 ## 서버 관련 지침서
-  - [서버 지침서]
+  - [서버 지침서](https://github.com/DGU-minory-lab/Lab_first_step/wiki/%EC%84%9C%EB%B2%84-%EC%86%8C%EA%B0%9C)
   - [slurm 사용법]
 
 ## 인터넷 관련
